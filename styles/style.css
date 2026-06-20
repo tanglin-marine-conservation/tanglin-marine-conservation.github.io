@@ -1,0 +1,448 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Changa+One&display=swap');
+@import url(https://fonts.googleapis.com/css?family=Open+Sans:600);
+body{
+  
+    display: flex;
+    margin:0;
+    height:100vh;
+    color: #676767;
+    background-color:#003e6f;
+    background: 
+linear-gradient(
+rgba(0, 20, 60, 0.3),
+rgba(0, 20, 60, 0.3)
+),
+url("../images/shark.jpg");
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+body, html, * {
+    cursor: url("../images/newestnemo.png"),auto;
+}
+.boxbox{
+    margin-top: 5vh;
+    background-color:#fff;
+    width: 80%;
+    height: 75vh !important;
+    min-height:75%;
+    padding-left: 25px;
+    padding-bottom: 25px;
+    padding-right: 25px;
+    border: 5px solid rgb(6, 0, 65);
+    border-radius: 20px;
+    overflow-y: auto;
+}
+h1 {
+    color:coral;
+    font-family: 'Open Sans', sans-serif;
+    text-transform: uppercase;
+    font-weight: 100;
+    border-left: 5px solid lightskyblue;
+    padding-left:10px;
+
+}
+img{
+    width:200px;
+    height: 200px;
+}
+
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0 100px;
+  font-family: 'Open Sans', sans-serif;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 105px;
+  z-index: 9999;
+  overflow: visible;
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 6, 53, 0.8);
+  z-index: 0;
+
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 72%,
+    88% 76%,
+    72% 84%,
+    55% 78%,
+    38% 88%,
+    22% 100%,
+    8% 94%,
+    0 86%
+  );
+}
+
+
+header .logo {
+  display: flex;
+  align-items: center;
+  float: left;
+  height: 90px;
+  color: #fff;
+  font-weight: bold;
+}
+
+header .logo img {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+}
+
+.logo-title {
+  color: white;
+  text-transform: uppercase;
+  width: 150px;
+  font-size: 17px;
+  line-height: 17px;
+  margin-left: 25px;
+  font-family: 'Open Sans', sans-serif;
+}
+
+header nav {
+  float: right;
+}
+
+header nav ul {
+  margin: 0;
+  padding: 0;
+  margin-top: -10px;
+  display: flex;
+}
+
+header nav ul li {
+  list-style: none;
+  position: relative;
+}
+
+header nav ul li a {
+  height: 90px;
+  line-height: 90px;
+  padding: 0 20px;
+  color: #fff;
+  text-decoration: none;
+  display: block;
+}
+
+header nav ul li a:hover,
+header nav ul li a.active {
+  color: #fff;
+  background: #2196f3;
+}
+
+header nav ul li ul {
+  position: absolute;
+  top: 90px;
+  left: 0;
+  background: #333;
+  display: none;
+  z-index: 10000;
+}
+
+header nav ul li:hover > ul {
+  display: block;
+}
+
+header nav ul li ul li {
+  display: block;
+  width: 220px;
+}
+
+header nav ul li ul li a {
+  height: auto;
+  line-height: 20px;
+  padding: 15px 20px;
+}
+
+.menu-toggle {
+  color: #fff;
+  float: right;
+  line-height: 90px;
+  font-size: 24px;
+  cursor: pointer;
+  display: none;
+}
+
+header nav {
+  position: relative;
+  z-index: 10;
+}
+
+.menu-toggle {
+  position: relative;
+  z-index: 20;
+}
+
+header .logo {
+  position: relative;
+  z-index: 20;
+}
+
+header nav ul li ul {
+  z-index: 99999;
+}
+
+@media (max-width: 1000px) {
+
+  header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 105px;
+    padding: 0 20px;
+    box-sizing: border-box;
+    overflow: visible;
+  }
+
+  header .logo {
+    float: none;
+    height: 90px;
+    display: flex;
+    align-items: center;
+  }
+
+  header .logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+  }
+
+  header::before {
+  z-index: 0;
+}
+
+header .logo,
+header nav,
+.menu-toggle {
+  position: relative;
+  z-index: 2;
+}
+
+  .logo-title {
+    float: none;
+    width: 130px;
+    margin: 0 0 0 15px;
+    font-size: 14px;
+    line-height: 15px;
+  }
+
+  .menu-toggle {
+    display: block;
+    position: absolute;
+    top: 22px;
+    right: 22px;
+    z-index: 999999;
+    width: 44px;
+    height: 44px;
+    line-height: 44px;
+    text-align: center;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    background: transparent;
+  }
+
+  header nav {
+    float: none;
+    position: absolute;
+    top: 75px;
+    left: -100%;
+    width: 100%;
+    background: #333;
+    z-index: 99999;
+    transition: left 0.35s ease;
+  }
+
+  header nav.active {
+    left: 0;
+  }
+
+  header nav ul {
+    display: block;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  header nav ul li {
+    display: block;
+    width: 100%;
+    position: relative;
+  }
+
+  header nav ul li a {
+    display: block;
+    height: auto;
+    line-height: 20px;
+    margin: 0;
+    padding: 18px 20px;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+  }
+
+  header nav ul li a:hover {
+    background: #2196f3;
+  }
+
+  header nav ul li ul {
+    position: static;
+    display: none;
+    width: 100%;
+    background: #003e6f;
+  }
+
+  header nav ul li.active > ul {
+    display: block;
+  }
+
+  header nav ul li ul li {
+    width: 100%;
+  }
+
+  header nav ul li.sub-menu::before {
+    right: 20px;
+    top: 0;
+    line-height: 56px;
+    z-index: 3;
+  }
+}
+
+textarea{
+min-height: 100px;
+min-width: 80%;
+}
+button{
+width: 81%;
+	color: #fff;
+	cursor: pointer;
+  background-color: #4CAF50;
+	display: block;
+	position: relative;
+	border: 2px solid #F7CA18;
+	transition: all 0.4s cubic-bezier(0.42, 0, 0.58, 1);
+  padding: 15px;
+}
+button:hover {
+	color: #fff !important;
+	text-shadow: nthree;
+  background: transparent !important;
+}
+button:hover:before {
+	left: 0%;
+	right: auto;
+	width: 100%;
+}
+button:before {
+	display: block;
+	position: absolute;
+	top: 0px;
+	right: 0px;
+	height: 100%;
+	width: 0px;
+	z-index: -1;
+	content: '';
+	color: #fff !important;
+	background: transparent !important;
+	transition: all 0.4s cubic-bezier(0.42, 0, 0.58, 1);
+}
+
+
+.footer {
+    width: 100%;
+    padding:10px;
+    background:#09002e;
+    bottom:0px;
+    position: fixed;
+    text-align: center;
+    color:aliceblue;
+    height:20px;
+}
+.team-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 28px;
+      align-items: start;
+    }
+
+    .member {
+      background: #ffffff;
+      border: 1px solid rgba(17, 24, 39, 0.08);
+      border-radius: 16px;
+      padding: 22px 18px;
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.06);
+    }
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 14px;
+      border: 4px solid #ffffff;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+    }
+
+.videobox {
+  position: relative;
+  left: 0;
+  width: 100%;
+  height: 100vh; /* full screen */
+  overflow: hidden;
+  z-index: -3;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.videobox iframe {
+  width: 100%;
+  height: 100%;
+  top:0px;
+  left:0px;
+  position:absolute;
+}
+.bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+}
+
+.video-overlay {
+  position: relative;
+  color: white;
+  text-align: center;
+  top: 45%;
+  transform: translateY(-50%);
+}
+.video-overlay h1 {
+  font-size: 75px;
+  color: rgb(26, 57, 151);
+  text-shadow: 2px 0 #fff, -2px 0 #fff, 0 2px #fff, 0 -2px #fff, 1px 1px #fff, -1px -1px #fff, 1px -1px #fff, -1px 1px #fff;
+    font-family: "Noto Sans", sans-serif;
+    font-weight:700;
+}
+.video-overlay p {
+  font-size: 30px;
+ color:   aliceblue;
+   font-family: "Noto Sans", sans-serif;
+}
